@@ -71,7 +71,13 @@ class Model:
         normals=np.zeros(p.shape)
         fn=np.cross(p[f[:,1]]-p[f[:,0]],p[f[:,2]]-p[f[:,0]])
         for j in range(3): np.add.at(normals,f[:,j],fn)
-        normals/=np.maximum(1e-12,np.linalg.norm(normals,axis=1,keepdims=True))
+        lengths=np.linalg.norm(normals,axis=1)
+        # Flat annular end faces lie in the hub plane. At a coincident seam
+        # the area-weighted fan can cancel; use its outward axial normal.
+        for i in np.flatnonzero(lengths<1e-10):
+            axis=int(np.argmax(np.abs(p[i]-p.mean(axis=0)))) if not name.endswith("_TYRE") else 0
+            normals[i]=np.eye(3)[axis]*(1 if p[i,axis]>=p[:,axis].mean() else -1)
+        normals/=np.linalg.norm(normals,axis=1,keepdims=True)
         # Provide a continuous UV coordinate for shaders that require TEXCOORD_0.
         uv=p[:,[2,1]]-p[:,[2,1]].min(axis=0)
         uv/=np.maximum(1e-9,uv.max(axis=0))
