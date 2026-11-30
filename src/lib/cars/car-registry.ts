@@ -42,6 +42,7 @@ export type ModCarId = `mod:${string}`;
 export type BuiltInCarId =
   | "lc26"
   | "lc25"
+  | "kestrel-f43"
   | "amg-gt3"
   | "bmw-m4-gt3"
   | "mtr-496r"
@@ -404,6 +405,25 @@ const BUILT_IN_CARS: readonly CarDefinition[] = [
     physics: "lc25",
     year: 2025,
     sound: LC25_SOUND,
+  },
+  {
+    id: "kestrel-f43",
+    classId: "f1",
+    title: "Kestrel F43",
+    sub: "LIL443 Racing concept · LC25 handling · No. 43",
+    badge: "F43",
+    quality: "shared",
+    physics: "lc25",
+    year: 2025,
+    modelUrl: "/cars/kestrel-f43/model/kestrel-f43.glb",
+    sound: LC25_SOUND,
+    credit: {
+      title: "Kestrel F43",
+      author: "LIL443 Racing",
+      url: "/cars/kestrel-f43/showroom.html",
+      license: "Original project asset",
+      licenseUrl: "https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md#kestrel-f43",
+    },
   },
   {
     // The 2007 grid under one entry: each driver's livery brings their team's car (`CarSkin.modelUrl`), all eleven on

@@ -334,3 +334,7 @@ If you made a model, texture, sound or other asset used here and it is uncredite
 wrong license, or simply not meant to be in LibreCorsa, open a
 [rights / takedown request](https://github.com/librecorsa/librecorsa/issues/new?template=takedown-request.yml).
 It will be fixed or removed from the live site, usually within 7 days.
+
+## Kestrel F43
+
+An original formula-style body, wheels, cockpit and livery created for LIL443 Racing with a procedural Python model. The playable car shares the LC25 physics and the project’s synthesized engine audio. [Editable model generator](scripts/cars/build_kestrel.py).

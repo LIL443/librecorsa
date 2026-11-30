@@ -7,12 +7,12 @@ export default function HomePage() {
       <div className="absolute inset-0 -z-10 bg-linear-to-t from-black via-black/60 to-transparent" />
       <div className="max-w-2xl">
         <h1 className="lc-disp mb-4 text-5xl sm:text-7xl">{SITE_NAME}</h1>
-        <p className="mb-8 text-lg">Race the LC25 and LC26 prototypes at RISE Motordrome.</p>
+        <p className="mb-8 text-lg">Race the Kestrel F43, LC25 and LC26 at RISE Motordrome.</p>
         <a href="/play" className="inline-block rounded-md bg-white px-7 py-3 font-bold text-black">Play single-player</a>
         <footer className="mt-12 text-sm leading-6">
           An independent fork based on <a className="underline" href="https://librecorsa.org">LibreCorsa</a>. RISE Motordrome by Alp Yalay (LibreCorsa).
           <nav aria-label="Project information" className="mt-1 flex flex-wrap gap-x-4 underline">
-            <a href="/cars">Cars</a><a href="/circuits">Circuit</a><a href="https://github.com/LIL443/librecorsa/tree/vercel-racing">Source code</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md">Credits</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/public/tracks/rwanda_official/LICENSE.md">Circuit license</a>
+            <a href="/cars/kestrel-f43/showroom.html">Kestrel F43 showroom</a><a href="/cars">Cars</a><a href="/circuits">Circuit</a><a href="https://github.com/LIL443/librecorsa/tree/vercel-racing">Source code</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md">Credits</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/public/tracks/rwanda_official/LICENSE.md">Circuit license</a>
           </nav>
         </footer>
       </div>

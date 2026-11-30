@@ -4,7 +4,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://lil443-rac
 export const SITE_NAME = "LIL443 Racing";
 export const SITE_TITLE = "LIL443 Racing: free open-source racing simulator in your browser";
 export const SITE_DESCRIPTION =
-  "Drive the LC25 and LC26 prototypes at RISE Motordrome in a free single-player browser racing simulator.";
+  "Drive the Kestrel F43, LC25 and LC26 at RISE Motordrome in a free single-player browser racing simulator.";
 export const REPO_URL = "https://github.com/LIL443/librecorsa";
 /** Where a rights holder asks for an asset to be credited, corrected or removed */
 export const TAKEDOWN_URL = `${REPO_URL}/issues/new?template=takedown-request.yml`;

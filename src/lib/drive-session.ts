@@ -1819,7 +1819,7 @@ export class DriveSession {
             // LC-LMDH uses an opened-up cockpit anchor clear of its low carbon roof visor
             cameraAnchors: model.gt3Cockpit ? gt3RigCameraAnchors : car === "lc-lmdh" ? lcLmdhCameraAnchors : undefined,
             // F1 cars from 2018 on wear the 2026 Pirelli sidewall (the SF71H on its 13" tyres too; the models' own are poor)
-            pirelliSidewall: def.classId === "f1" && def.year >= 2018,
+            pirelliSidewall: def.classId === "f1" && def.year >= 2018 && def.id !== "kestrel-f43",
             // Non-F1 racing cars wear sagatron918's GT sidewall packs (optional `?tyres=<brand>` override for testing)
             gtSidewall:
               def.classId === "f1" || def.classId === "road"
