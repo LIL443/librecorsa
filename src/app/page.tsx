@@ -12,7 +12,7 @@ export default function HomePage() {
         <footer className="mt-12 text-sm leading-6">
           An independent fork based on <a className="underline" href="https://librecorsa.org">LibreCorsa</a>. RISE Motordrome by Alp Yalay (LibreCorsa).
           <nav aria-label="Project information" className="mt-1 flex flex-wrap gap-x-4 underline">
-            <a href="https://github.com/LIL443/librecorsa/tree/vercel-racing">Source code</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md">Credits</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/public/tracks/rwanda_official/LICENSE.md">Circuit license</a>
+            <a href="/cars">Cars</a><a href="/circuits">Circuit</a><a href="https://github.com/LIL443/librecorsa/tree/vercel-racing">Source code</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md">Credits</a><a href="https://github.com/LIL443/librecorsa/blob/vercel-racing/public/tracks/rwanda_official/LICENSE.md">Circuit license</a>
           </nav>
         </footer>
       </div>
