@@ -1371,10 +1371,10 @@ export const TitleMenu: React.FC<TitleMenuProps> = (props) => {
             <div className="flex shrink-0 items-center gap-x-5 text-[13px] font-semibold">
               {(
                 [
-                  ["press", t("press"), withBasePath("/press")],
+                  ["credits", "Asset credits", "https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md"],
                   ["privacy", t("privacy"), withBasePath("/privacy")],
                   ["docs", t("docs"), DOCS_URL],
-                  ["github", "GitHub", REPO_URL],
+                  ["github", "Source code", "https://github.com/LIL443/librecorsa/tree/vercel-racing"],
                 ] as const
               ).map(([id, label, href]) => (
                 <a key={id} data-bar-link={id} href={href} target="_blank" rel="noopener" className={BAR_LINK}>

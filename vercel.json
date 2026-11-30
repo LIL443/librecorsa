@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "out",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/download",
+      "destination": "https://librecorsa.org/download",
+      "permanent": false
+    },
+    {
+      "source": "/support",
+      "destination": "https://librecorsa.org/support",
+      "permanent": false
+    },
+    {
+      "source": "/press",
+      "destination": "https://librecorsa.org/press",
+      "permanent": false
+    }
+  ]
+}

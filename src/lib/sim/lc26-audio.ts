@@ -12,7 +12,7 @@
 
 import { withBasePath } from '@/lib/base-path';
 
-export const LC26_AUDIO_DIR = '/lc26/audio/';
+export const LC26_AUDIO_DIR = '/cars/lc25/audio/';
 
 interface LoopEntry {
   file: string;

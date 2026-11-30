@@ -1,11 +1,11 @@
 /** Public address of the hosted game, for canonical URLs, the sitemap and share cards */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://librecorsa.org").replace(/\/+$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://lil443-racing.vercel.app").replace(/\/+$/, "");
 
-export const SITE_NAME = "LibreCorsa";
-export const SITE_TITLE = "LibreCorsa: free open-source racing simulator in your browser";
+export const SITE_NAME = "LIL443 Racing";
+export const SITE_TITLE = "LIL443 Racing: free open-source racing simulator in your browser";
 export const SITE_DESCRIPTION =
-  "Free, open-source sim racing in your browser: 500 Hz physics, open-wheelers and a GT3, AI races, multiplayer and wheel force feedback. Nothing to install.";
-export const REPO_URL = "https://github.com/librecorsa/librecorsa";
+  "Drive the LC25 and LC26 prototypes at RISE Motordrome in a free single-player browser racing simulator.";
+export const REPO_URL = "https://github.com/LIL443/librecorsa";
 /** Where a rights holder asks for an asset to be credited, corrected or removed */
 export const TAKEDOWN_URL = `${REPO_URL}/issues/new?template=takedown-request.yml`;
 /** Voluntary tips (same as .github/FUNDING.yml); unlocks nothing in the game but the Supporter badge, the assets are non-commercial */

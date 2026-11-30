@@ -16,7 +16,7 @@ export default function PlayPage() {
   return (
     <main className="h-dvh w-screen overflow-hidden bg-lc-void">
       {/* Read by screen readers and search engines; the game itself draws to a canvas */}
-      <h1 className="sr-only">Play LibreCorsa: free open-source racing simulator in your browser</h1>
+      <h1 className="sr-only">Play LIL443 Racing: free open-source racing simulator in your browser</h1>
       <p className="sr-only">{SITE_DESCRIPTION}</p>
       {/* In another site's frame, a card that sends the player to librecorsa.org instead of the game */}
       <OfficialSiteGate>

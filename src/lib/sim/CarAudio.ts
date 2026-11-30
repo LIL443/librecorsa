@@ -67,7 +67,7 @@ export interface CarSoundSource {
 const BANK_RETRY_MS = 10_000;
 
 export const LC26_SOUND: CarSoundSource = { id: 'lc26', assetDir: LC26_AUDIO_DIR, limiterRpm: LC26_ENGINE.limiterRpm };
-export const F1_2026_SOUND: CarSoundSource = { id: 'f12026', assetDir: '/cars/f12026/audio/', limiterRpm: 12500 };
+export const F1_2026_SOUND: CarSoundSource = { id: 'f12026', assetDir: '/cars/lc25/audio/', limiterRpm: 12500 };
 /** The AMG GT3 vehicle model's limiter (its gearbox redline) */
 const AMG_GT3_LIMITER_RPM = AMG_GT3_CONFIG.gearbox.gears.redline_rpm;
 export const BMW_M4_GT3_SOUND: CarSoundSource = { id: 'bmw-m4-gt3', assetDir: '/cars/bmw-m4-gt3/audio/', limiterRpm: 7000, physicsLimiterRpm: AMG_GT3_LIMITER_RPM };

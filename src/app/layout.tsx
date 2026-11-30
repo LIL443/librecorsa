@@ -6,7 +6,7 @@ import { buildIdFromEnv } from "@/lib/build-id";
 import { FORWARD_TO_GAME } from "@/lib/home/forward-to-game";
 import { I18nProvider } from "@/i18n/I18nProvider";
 import { LauncherHeartbeat } from "@/components/launcher/LauncherHeartbeat";
-import { AUTHOR_PROFILES, DOCS_URL, REPO_URL, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 /*
  * The UI fonts ship with the app (Latin subsets, as Google Fonts serves them; SIL OFL 1.1, licences in ./fonts).
@@ -49,28 +49,6 @@ export const metadata: Metadata = {
   title: { default: SITE_TITLE, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "sim racing",
-    "racing simulator",
-    "browser racing game",
-    "free racing game",
-    "open source racing game",
-    "motorsport simulator",
-    "formula car",
-    "GT3",
-    "force feedback",
-    "WebGL",
-  ],
-  authors: [{ name: "KhazP", url: "https://github.com/KhazP" }],
-  creator: "KhazP",
-  category: "games",
-  // The patch notes as RSS (src/app/feed.xml): pages with their own alternates leave it to the home page
-  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "LibreCorsa: What's new" }] } },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
-  },
   openGraph: {
     type: "website",
     url: "/",
@@ -105,48 +83,6 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-// schema.org description for search results: the site (its name in results), the game and who makes them, linked by
-// id. Naming this site and my accounts here is what tells search engines which LibreCorsa site is the game's own
-const AUTHOR = {
-  "@type": "Person",
-  "@id": `${SITE_URL}/#author`,
-  name: "KhazP",
-  alternateName: "Alp Yalay",
-  url: "https://github.com/KhazP",
-  sameAs: AUTHOR_PROFILES,
-};
-const WEBSITE = {
-  "@type": "WebSite",
-  "@id": `${SITE_URL}/#website`,
-  name: SITE_NAME,
-  url: `${SITE_URL}/`,
-  description: SITE_DESCRIPTION,
-  inLanguage: "en",
-  publisher: { "@id": AUTHOR["@id"] },
-  about: { "@id": `${SITE_URL}/#game` },
-};
-const GAME = {
-  "@type": ["VideoGame", "WebApplication"],
-  "@id": `${SITE_URL}/#game`,
-  name: SITE_NAME,
-  url: `${SITE_URL}/`,
-  description: SITE_DESCRIPTION,
-  image: `${SITE_URL}/opengraph-image.jpg`,
-  applicationCategory: "GameApplication",
-  genre: ["Racing", "Simulation", "Sim racing"],
-  gamePlatform: "Web browser",
-  operatingSystem: "Any (runs in a WebGL2 browser)",
-  playMode: ["SinglePlayer", "MultiPlayer"],
-  isAccessibleForFree: true,
-  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-  license: "https://www.gnu.org/licenses/agpl-3.0.html",
-  codeRepository: REPO_URL,
-  sameAs: [REPO_URL, DOCS_URL],
-  author: { "@id": AUTHOR["@id"] },
-  publisher: { "@id": AUTHOR["@id"] },
-};
-const jsonLd = { "@context": "https://schema.org", "@graph": [WEBSITE, GAME, AUTHOR] };
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -160,11 +96,6 @@ export default function RootLayout({
       <body className="bg-lc-void text-lc-chalk antialiased">
         {/* Old links to "/" go on to the game at /play before the home page is drawn (forward-to-game.ts) */}
         <script dangerouslySetInnerHTML={{ __html: FORWARD_TO_GAME }} />
-        <script
-          type="application/ld+json"
-          // Static data, escaped so it can't close the script element
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-        />
         <I18nProvider>{children}</I18nProvider>
         {/* Under the offline launcher, it quits once no page of the game is open */}
         <LauncherHeartbeat />
