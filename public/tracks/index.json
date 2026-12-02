@@ -785,5 +785,27 @@
     "quality": "sim",
     "defaultTimeOfDay": "night",
     "unlisted": true
+  },
+  {
+    "id": "spa_2022",
+    "name": "Circuit de Spa-Francorchamps",
+    "layout": "2022 Grand Prix layout",
+    "country": "Belgium",
+    "city": "Stavelot",
+    "lengthM": 7022.21,
+    "turns": 19,
+    "direction": "clockwise",
+    "dataUrl": "/tracks/spa_2022/track_data.json",
+    "credit": {
+      "title": "Circuit de Spa-Francorchamps 2022 layout",
+      "author": "Dave Love SketchFab",
+      "url": "https://sketchfab.com/3d-models/circuit-de-spa-francorchamps-2022-layout-ac681fbf548144498c130c3aa0adeb54",
+      "short": null,
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authorUrl": "https://sketchfab.com/Tyler_Dave",
+      "note": "Converted for LIL443 Racing with a driving surface, barriers, timing gates and a starting grid."
+    },
+    "quality": "sketchfab"
   }
 ]
