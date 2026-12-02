@@ -8,7 +8,7 @@
 export const HOSTED_CONTENT = process.env.NEXT_PUBLIC_HOSTED_CONTENT === "1";
 
 /** The cars in the repository: both F1 prototypes ship with their models and sound banks */
-export const REPO_CAR_IDS: ReadonlySet<string> = new Set(["lc26", "lc25", "kestrel-f43"]);
+export const REPO_CAR_IDS: ReadonlySet<string> = new Set(["lc26", "lc25", "kestrel-f43", "mercedes-w17"]);
 
 /** The circuits in the repository */
 export const REPO_TRACK_IDS: ReadonlySet<string> = new Set(["rwanda_official_short", "rwanda_official"]);

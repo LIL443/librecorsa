@@ -55,6 +55,7 @@ interface ExpectedSound {
 
 const EXPECTED_SOUNDS: Record<CarId, ExpectedSound> = {
   lc26: { sound: F1_2026_SOUND, maxIdleRpm: 4200 },
+  "mercedes-w17": { sound: F1_2026_SOUND, maxIdleRpm: 4200 },
   lc25: { sound: LC25_SOUND, maxIdleRpm: 4200 },
   "kestrel-f43": { sound: LC25_SOUND, maxIdleRpm: 4200 },
   "amg-gt3": { sound: AMG_GT3_SOUND, maxIdleRpm: 1600 },

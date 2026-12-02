@@ -43,6 +43,7 @@ export type BuiltInCarId =
   | "lc26"
   | "lc25"
   | "kestrel-f43"
+  | "mercedes-w17"
   | "amg-gt3"
   | "bmw-m4-gt3"
   | "mtr-496r"
@@ -332,6 +333,8 @@ export interface CarDefinition {
   year: number;
   /** A ported GLB on the generic rig (`ported-car-model.ts`); absent: the vehicle model's own car */
   modelUrl?: string;
+  /** Keep the sidewall texture supplied with the car. */
+  useOriginalTyres?: boolean;
   /**
    * The plan of its body at barrier height when the body is not its vehicle model's own (`ChassisData.bodyPlan`, as
    * `scripts/cars/measure-car-plans.ts` prints it): the barriers meet this car's outline, not the other's
@@ -415,6 +418,7 @@ const BUILT_IN_CARS: readonly CarDefinition[] = [
     quality: "shared",
     physics: "lc25",
     year: 2025,
+    useOriginalTyres: true,
     modelUrl: "/cars/kestrel-f43/model/kestrel-f43.glb",
     sound: LC25_SOUND,
     credit: {
@@ -423,6 +427,27 @@ const BUILT_IN_CARS: readonly CarDefinition[] = [
       url: "/cars/kestrel-f43/showroom.html",
       license: "Original project asset",
       licenseUrl: "https://github.com/LIL443/librecorsa/blob/vercel-racing/CREDITS.md#kestrel-f43",
+    },
+  },
+  {
+    id: "mercedes-w17",
+    classId: "f1",
+    title: "Mercedes W17",
+    sub: "2026 Formula 1 · No. 63 · LC26 handling",
+    badge: "W17",
+    quality: "shared",
+    physics: "lc26",
+    year: 2026,
+    modelUrl: "/cars/mercedes-w17/model/mercedes-w17.glb",
+    useOriginalTyres: true,
+    sound: F1_2026_SOUND,
+    credit: {
+      title: "2026 Mercedes W17",
+      author: "Dave Love SketchFab",
+      authorUrl: "https://sketchfab.com/Tyler_Dave",
+      url: "https://sketchfab.com/3d-models/2026-mercedes-w17-b806f1e70aa343219e7158169549b97b",
+      ...CC_BY,
+      note: "Adapted for LIL443 Racing with articulated wheels, onboard cameras and optimized textures.",
     },
   },
   {

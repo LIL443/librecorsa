@@ -21,6 +21,7 @@ interface OverWheelView {
 
 const OVER_WHEEL: Readonly<Record<CarId, OverWheelView>> = {
   lc26: { fromEye: [0, -0.03, 0.18], pitchDeg: -14, fovDeg: 58 },
+  "mercedes-w17": { fromEye: [0, -0.03, 0.18], pitchDeg: -14, fovDeg: 58 },
   "kestrel-f43": { fromEye: [0, -0.05, 0.16], pitchDeg: -10, fovDeg: 60 },
   lc25: { fromEye: [0, -0.03, 0.18], pitchDeg: -14, fovDeg: 58 },
   // Both GT3 cameras sit ahead of everything the wheel sweeps (the near plane is 12 cm), so no grip crosses the lens

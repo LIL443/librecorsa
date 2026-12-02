@@ -338,3 +338,7 @@ It will be fixed or removed from the live site, usually within 7 days.
 ## Kestrel F43
 
 An original formula-style body, wheels, cockpit and livery created for LIL443 Racing with a procedural Python model. The playable car shares the LC25 physics and the project’s synthesized engine audio. [Editable model generator](scripts/cars/build_kestrel.py).
+
+## 2026 Mercedes W17
+
+[2026 Mercedes W17](https://sketchfab.com/3d-models/2026-mercedes-w17-b806f1e70aa343219e7158169549b97b) by [Dave Love SketchFab](https://sketchfab.com/Tyler_Dave) is distributed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). LIL443 Racing adapted the wheel and steering pivots, added camera positions, adjusted decal transparency and resized textures for the browser. The playable car uses the game's LC26 handling and audio.
