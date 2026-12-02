@@ -792,7 +792,7 @@
     "layout": "2022 Grand Prix layout",
     "country": "Belgium",
     "city": "Stavelot",
-    "lengthM": 7022.21,
+    "lengthM": 6984.98,
     "turns": 19,
     "direction": "clockwise",
     "dataUrl": "/tracks/spa_2022/track_data.json",
